@@ -3599,5 +3599,99 @@
         "estado_agente": "ok",
         "fuentes": "https://www.einforma.com/informacion-empresa/alerce-informatica-aplicada, https://www.iberinform.es/empresa/361436/alerce-informatica-aplicada",
         "fecha_inclusion": "2026-11-27"
+    },
+    {
+        "nombre": "Uyara Studios",
+        "latitud": "41.6519653",
+        "longitud": "-0.8817686",
+        "direccion": "PUBG Studios, Plaza de España, 50001 Zaragoza, España",
+        "sin_ubicacion": false,
+        "descripcion": "Estudio creativo de 3D y audiovisual con sede en Zaragoza, especializado en animación 3D, CGI, FOOH y DOOH, spots publicitarios, eventos y visualización de producto para marcas.",
+        "tags": [
+            "animación 3d",
+            "cgi",
+            "audiovisual",
+            "producción virtual",
+            "diseño"
+        ],
+        "ciclo": "Otro",
+        "estado_agente": "ok",
+        "fuentes": "https://uyarastudios.com/",
+        "fecha_inclusion": "2026-12-01"
+    },
+    {
+        "nombre": "The Fly Design",
+        "latitud": "41.609592",
+        "longitud": "-0.8853199",
+        "direccion": "The Gallery, Avenida Isla de Murano, 50021 Zaragoza, España",
+        "sin_ubicacion": false,
+        "descripcion": "Estudio de Zaragoza que ofrece servicios de modelado y animación 3D, motion graphics, infografía arquitectónica y formación en Cinema 4D y Redshift, dirigido por Fernando Muñoz.",
+        "tags": [
+            "modelado 3d",
+            "animación",
+            "motion graphics",
+            "cinema 4d",
+            "infografía"
+        ],
+        "ciclo": "Otro",
+        "estado_agente": "ok",
+        "fuentes": "https://theflydesign.es/ ; https://theflydesign.es/sobre-mi/",
+        "fecha_inclusion": "2026-12-01"
+    },
+    {
+        "nombre": "Jiménez Carbó Digital",
+        "latitud": "41.6456796",
+        "longitud": "-0.8931532",
+        "direccion": "Jiménez Huarte, Joaquín, Jiménez Huarte, Avenida Francisco de Goya, 72, 50005 Zaragoza, España",
+        "sin_ubicacion": false,
+        "descripcion": "Agencia de marketing digital de Zaragoza que combina estrategia, marketing y tecnología para ayudar a empresas a crecer y mejorar su presencia digital.",
+        "tags": [
+            "marketing digital",
+            "estrategia online",
+            "tecnología",
+            "presencia digital"
+        ],
+        "ciclo": "Marketing",
+        "estado_agente": "ok",
+        "fuentes": "https://jimenezcarbo.com/",
+        "fecha_inclusion": "2026-12-01"
+    },
+    {
+        "nombre": "Desafío Inventor",
+        "latitud": "41.6413222",
+        "longitud": "-0.8697183",
+        "direccion": "Desafío 73, Calle Privilegio de la Unión, 52, 50013 Zaragoza, España",
+        "sin_ubicacion": false,
+        "descripcion": "Empresa zaragozana especializada en desarrollo electrónico, diseño de PCBs, prototipado de hardware y fabricación industrial para clientes en Aragón y toda España.",
+        "tags": [
+            "hardware",
+            "electrónica",
+            "pcb",
+            "prototipado",
+            "fabricación industrial"
+        ],
+        "ciclo": "Otro",
+        "estado_agente": "ok",
+        "fuentes": "https://desafioinventor.com/",
+        "fecha_inclusion": "2026-12-01"
+    },
+    {
+        "nombre": "Sedoscom",
+        "latitud": "",
+        "longitud": "",
+        "direccion": "",
+        "sin_ubicacion": true,
+        "descripcion": "Empresa de Zaragoza dedicada a la fabricación y montaje de prototipos electrónicos y pequeñas series, diseño de unidades electrónicas y desarrollo de equipos de test a medida.",
+        "tags": [
+            "electrónica",
+            "prototipado",
+            "fabricación",
+            "testing",
+            "hardware"
+        ],
+        "ciclo": "Otro",
+        "estado_agente": "ok",
+        "fuentes": "https://www.sedoscom.es/",
+        "fecha_inclusion": "2026-12-01"
     }
 ]
