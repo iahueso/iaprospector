@@ -3693,5 +3693,96 @@
         "estado_agente": "ok",
         "fuentes": "https://www.sedoscom.es/",
         "fecha_inclusion": "2026-12-01"
+    },
+    {
+        "nombre": "Entibo",
+        "latitud": "",
+        "longitud": "",
+        "direccion": "",
+        "sin_ubicacion": true,
+        "descripcion": "Empresa aragonesa especializada en desarrollo web, data science e inteligencia artificial, con proyectos propios de visión artificial aplicados a automatización, como el conteo automático de grullas en Gallocanta mediante visión por computador.",
+        "tags": [
+            "visión artificial",
+            "inteligencia artificial",
+            "desarrollo web",
+            "data science"
+        ],
+        "ciclo": "IA y Big Data",
+        "estado_agente": "ok",
+        "fuentes": "https://entibo.es/ia-zaragoza/ ; https://entibo.es/ ; https://es.linkedin.com/company/entibo",
+        "fecha_inclusion": "2026-12-02"
+    },
+    {
+        "nombre": "ACK",
+        "latitud": "41.6641463",
+        "longitud": "-0.8045893",
+        "direccion": "ACK, Autovía del Nordeste, 50057 Zaragoza, España",
+        "sin_ubicacion": false,
+        "descripcion": "Empresa tecnológica con sede en el Polígono Malpica de Zaragoza, fundada en 1993, especializada en el desarrollo de software DMS (Dealer Management System) para concesionarios y talleres del sector automoción en toda España.",
+        "tags": [
+            "dms",
+            "software gestión",
+            "automoción",
+            "desarrollo software"
+        ],
+        "ciclo": "DAW",
+        "estado_agente": "ok",
+        "fuentes": "https://ack.es/",
+        "fecha_inclusion": "2026-12-02"
+    },
+    {
+        "nombre": "Advance Soluciones",
+        "latitud": "",
+        "longitud": "",
+        "direccion": "",
+        "sin_ubicacion": true,
+        "descripcion": "Empresa con sede en Zaragoza, partner oficial de Microsoft con la designación Business Applications. Especializada en la implantación de Microsoft Dynamics 365 Business Central y migraciones desde Dynamics NAV/Navision, con más de 20 años de experiencia en el sector ERP.",
+        "tags": [
+            "erp",
+            "microsoft dynamics",
+            "business central",
+            "navision",
+            "consultoría it"
+        ],
+        "ciclo": "ASIR",
+        "estado_agente": "ok",
+        "fuentes": "https://www.advancesoluciones.com/partner-business-central/zaragoza/ ; https://destaco.es/empresa/business-central-navision-advance-soluciones-zaragoza ; https://www.sortlist.com/agency/erp-navision-business-central-advance-soluciones",
+        "fecha_inclusion": "2026-12-02"
+    },
+    {
+        "nombre": "Deveco (Deveco.IT)",
+        "latitud": "",
+        "longitud": "",
+        "direccion": "",
+        "sin_ubicacion": true,
+        "descripcion": "Consultora tecnológica con sede física en Zaragoza (Calle del Coso 31), especializada en inteligencia artificial aplicada, desarrollo de software a medida y automatización de procesos para empresas.",
+        "tags": [
+            "inteligencia artificial",
+            "software a medida",
+            "automatización",
+            "consultoría tecnológica"
+        ],
+        "ciclo": "IA y Big Data",
+        "estado_agente": "ok",
+        "fuentes": "https://es.linkedin.com/company/deveco.tech ; https://encuentre-abierto.es/zaragoza/devecoit-1894275 ; https://technology.belplan.es/zaragoza/devecoit",
+        "fecha_inclusion": "2026-12-02"
+    },
+    {
+        "nombre": "Incotec",
+        "latitud": "",
+        "longitud": "",
+        "direccion": "",
+        "sin_ubicacion": true,
+        "descripcion": "Consultora de innovación e I+D+i con sede en Zaragoza y delegaciones en España, orientada a la búsqueda de financiación y gestión de proyectos de innovación tecnológica.",
+        "tags": [
+            "innovación",
+            "i+d+i",
+            "consultoría",
+            "financiación"
+        ],
+        "ciclo": "Administración",
+        "estado_agente": "ok",
+        "fuentes": "https://incotec.es/consultoria-innovacion-zaragoza/",
+        "fecha_inclusion": "2026-12-02"
     }
 ]
